@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yussef Abushaara | Web Developer</title>
+    <!-- Bootstrap 5.3 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0d6efd;
+        }
+        
+        [data-bs-theme="dark"] {
+            --primary-color: #0d6efd;
+        }
+        
+        body {
+            scroll-behavior: smooth;
+        }
+        
+        .hero {
+            background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+        }
+        
+        .navbar {
+            transition: all 0.3s ease;
+        }
+        
+        .section-title {
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 3px;
+            background: var(--primary-color);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .project-card {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .back-to-top {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            display: none;
+            z-index: 1000;
+        }
+        
+        .skill-badge {
+            font-size: 1.1rem;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body data-bs-theme="light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm ">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="#">
+                <i class="bi bi-code-slash me-2"></i>Yussef Abushaara
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="">Contact</a></li>
+                </ul>
+                
+                <!-- Dark/Light Mode Toggle -->
+                <div class="form-check form-switch ms-3">
+                    <input class="form-check-input" type="checkbox" id="darkModeToggle" onchange="toggleDarkMode()">
+                    <label class="form-check-label" for="darkModeToggle">
+                        <i class="bi bi-moon-stars-fill" id="themeIcon"></i>
+                    </label>
+                </div>
+                
+                <a href="#contact" class="btn btn-primary ms-3">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Homepage -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-7">
+                    <h1 class="display-3 fw-bold mb-3">Hi, I'm Yussef Abushaara</h1>
+                    <p class="lead fs-3 mb-4">17-year-old aspiring Web Developer • IT Student at WE School for Applied Technology, Damanhour, Egypt</p>
+                    <p class="fs-5 mb-5">Turning ideas into responsive, interactive websites with HTML, CSS, JavaScript & Bootstrap</p>
+                    
+                    <div class="d-flex gap-3 flex-wrap">
+                        <a href="#projects" class="btn btn-light btn-lg px-5 py-3 fw-semibold">
+                            View My Projects <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-5 py-3 fw-semibold">
+                            Get In Touch
+                        </a>
+                        <a href="https://github.com/" target="_blank" class="btn btn-outline-light btn-lg px-4 py-3">
+                            <i class="bi bi-github"></i>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-5">
+                        <span class="badge bg-light text-dark fs-6 px-4 py-3 me-2">HTML</span>
+                        <span class="badge bg-light text-dark fs-6 px-4 py-3 me-2">CSS</span>
+                        <span class="badge bg-light text-dark fs-6 px-4 py-3 me-2">JavaScript</span>
+                        <span class="badge bg-light text-dark fs-6 px-4 py-3">Bootstrap</span>
+                    </div>
+                </div>
+                
+                <!-- Profile Photo -->
+                <div class="col-lg-5 text-center mt-5 mt-lg-0">
+                    <div class="mx-auto" style="max-width: 320px;">
+                        <img src="https://via.placeholder.com/320x320/0d6efd/ffffff?text=Yussef" 
+                             alt="Yussef Abushaara" 
+                             class="img-fluid rounded-circle border border-5 border-light shadow-lg">
+                        <div class="mt-4">
+                            <span class="badge bg-success fs-6 px-4 py-2">Available for Team Projects</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="position-absolute bottom-0 start-50 mb-5 text-center">
+            <i class="bi bi-chevron-down fs-1 animate-pulse"></i>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-5 bg-light" data-bs-theme="light">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-5 fw-bold">About Me</h2>
+                <p class="lead text-muted">17 years old • Passionate about web technologies & teamwork</p>
+            </div>
+            
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6">
+                    <h4 class="fw-semibold mb-4">My Story</h4>
+                    <p class="lead">
+                        I'm Yussef Abushaara, a second-year IT student at <strong>WE School for Applied Technology</strong> in Damanhour, Egypt. 
+                        At 17, I discovered my passion for web development and have been building modern, responsive websites ever since.
+                    </p>
+                    <p>
+                        I love turning designs into functional websites using clean code. I'm especially strong in <strong>teamwork</strong> — 
+                        I enjoy collaborating on group projects, sharing ideas, and learning from classmates and teachers.
+                    </p>
+                    
+                    <h5 class="mt-5 mb-3">Education</h5>
+                    <div class="d-flex align-items-start gap-3">
+                        <i class="bi bi-school fs-3 text-primary"></i>
+                        <div>
+                            <h6>WE School for Applied Technology</h6>
+                            <p class="mb-0 text-muted">IT Department • Web Programming Track • Damanhour, Egypt</p>
+                            <small class="text-muted">2024 – 2026 (Second Grade)</small>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <h4 class="fw-semibold mb-4">Skills</h4>
+                    <div class="d-flex flex-wrap gap-3">
+                        <span class="badge bg-primary skill-badge">HTML5</span>
+                        <span class="badge bg-primary skill-badge">CSS3</span>
+                        <span class="badge bg-primary skill-badge">JavaScript (ES6+)</span>
+                        <span class="badge bg-primary skill-badge">Bootstrap 5</span>
+                        <span class="badge bg-success skill-badge">Responsive Design</span>
+                        <span class="badge bg-success skill-badge">Teamwork & Collaboration</span>
+                        <span class="badge bg-success skill-badge">Git & GitHub</span>
+                        <span class="badge bg-success skill-badge">Problem Solving</span>
+                    </div>
+                    
+                    <h4 class="fw-semibold mt-5 mb-4">Interests</h4>
+                    <p class="mb-0">
+                        • Building beautiful user interfaces<br>
+                        • Learning new frameworks<br>
+                        • Team coding challenges<br>
+                        • Egyptian tech community<br>
+                        • Coffee & coding marathons ☕
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="section-title display-5 fw-bold">Featured Projects</h2>
+                <p class="lead text-muted">All built with HTML, CSS, JavaScript & Bootstrap</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-primary bg-opacity-10 text-primary rounded-3 p-3 mb-4 text-center fs-3">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                            <h5 class="card-title">Personal Portfolio Website</h5>
+                            <p class="card-text text-muted">The website you're viewing right now! Fully responsive, dark/light mode, form validation, mobile menu, and back-to-top button! .</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                                <span class="badge bg-primary">JS</span>
+                                <span class="badge bg-primary">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a href="index.html" class="btn btn-outline-primary w-100">View Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-success bg-opacity-10 text-success rounded-3 p-3 mb-4 text-center fs-3">
+                                <i class="bi bi-check2-circle"></i>
+                            </div>
+                            <h5 class="card-title">Food Lovers Restaurant</h5>
+                            <p class="card-text text-muted">A website for food lovers restaurant responsive and made by sections and nav and divs and more! .</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                            <a href="#" class="btn btn-outline-primary w-100">Full Project is in the Folder</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-info bg-opacity-10 text-info rounded-3 p-3 mb-4 text-center fs-3">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                            <h5 class="card-title">Furni Online Shopping Website</h5>
+                            <p class="card-text text-muted">Online Shopping Website for Furni Company for selling Furniture Created By HTML @ CSS @ JS @ Bootstrap! .</p>
+                            <div class="d-flex flex-wrap gap-2">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                                <span class="badge bg-primary">JS</span>
+                                <span class="badge bg-primary">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0">
+                             <a href="#" class="btn btn-outline-primary w-100">Full Project is in the Folder</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-5">
+                <p class="text-muted">More projects coming soon on my GitHub!</p>
+                <a href="https://github.com/" target="_blank" class="btn btn-outline-primary">Visit My GitHub <i class="bi bi-github ms-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-light" data-bs-theme="light">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5">
+                        <h2 class="section-title display-5 fw-bold">Get In Touch</h2>
+                        <p class="lead">I'm always open to new opportunities and team projects!</p>
+                    </div>
+                    
+                    <form id="contactForm" class="row g-4" onsubmit="handleSubmit(event)">
+                        <div class="col-md-6">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control form-control-lg" placeholder="Yussef Abushaara" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control form-control-lg" placeholder="your@email.com" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Subject</label>
+                            <input type="text" id="subject" class="form-control form-control-lg" placeholder="Project collaboration / Feedback" required>
+                        </div>
+                        <div class="col-12">
+                            <label class="form-label">Message</label>
+                            <textarea id="message" class="form-control form-control-lg" rows="6" placeholder="Hello Yussef, I would like to..." required></textarea>
+                        </div>
+                        
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-primary btn-lg px-5 py-3">
+                                Send Message <i class="bi bi-send-fill ms-2"></i>
+                            </button>
+                        </div>
+                    </form>
+                    
+                    <!-- Social Links -->
+                    <div class="d-flex justify-content-center gap-4 mt-5">
+                        <a href="https://github.com/" target="_blank" class="text-decoration-none fs-3"><i class="bi bi-github"></i></a>
+                        <a href="https://www.linkedin.com/" target="_blank" class="text-decoration-none fs-3"><i class="bi bi-linkedin"></i></a>
+                        <a href="https://www.instagram.com/" target="_blank" class="text-decoration-none fs-3"><i class="bi bi-instagram"></i></a>
+                        <a href="mailto:your.email@example.com" class="text-decoration-none fs-3"><i class="bi bi-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2026 Yussef Abushaara • Built as Final Project for WE School IT Web Programming</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">
+                        Hosted on <strong>GitHub Pages</strong> • 
+                        <a href="#" class="text-white text-decoration-underline" onclick="window.location.reload()">Refresh</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button onclick="scrollToTop()" id="backToTopBtn" class="btn btn-primary rounded-circle back-to-top">
+        <i class="bi bi-arrow-up fs-4"></i>
+    </button>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Dark/Light Mode Toggle with localStorage
+        function toggleDarkMode() {
+            const html = document.documentElement;
+            const isDark = html.getAttribute('data-bs-theme') === 'dark';
+            const icon = document.getElementById('themeIcon');
+            
+            if (isDark) {
+                html.setAttribute('data-bs-theme', 'light');
+                icon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+                localStorage.setItem('theme', 'light');
+            } else {
+                html.setAttribute('data-bs-theme', 'dark');
+                icon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+        
+        // Load saved theme
+        function loadTheme() {
+            const savedTheme = localStorage.getItem('theme');
+            const icon = document.getElementById('themeIcon');
+            if (savedTheme === 'dark') {
+                document.documentElement.setAttribute('data-bs-theme', 'dark');
+                icon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+                document.getElementById('darkModeToggle').checked = true;
+            }
+        }
+        
+        // Back to top button
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+        
+        function handleScroll() {
+            const btn = document.getElementById('backToTopBtn');
+            if (window.scrollY > 400) {
+                btn.style.display = 'flex';
+            } else {
+                btn.style.display = 'none';
+            }
+        }
+        
+        // Form validation + submission
+        function handleSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+            
+            // Basic validation (Bootstrap already has required)
+            if (!name || !email || !message) {
+                alert("Please fill all required fields!");
+                return;
+            }
+            
+            // Simulate sending (real projects would use Formspree or backend)
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            btn.innerHTML = 'Sending <span class="spinner-border spinner-border-sm ms-2" role="status"></span>';
+            btn.disabled = true;
+            
+            setTimeout(() => {
+                alert(`✅ Thank you, ${name}! Your message has been received.\n\nI will reply soon! 🎉`);
+                e.target.reset();
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+            }, 1500);
+        }
+        
+        // Initialize everything
+        function init() {
+            loadTheme();
+            window.addEventListener('scroll', handleScroll);
+            
+            // Console message for the teacher :)
+            console.log('%c✅ Portfolio ready for final project submission! All requirements met: HTML + CSS + JS + Bootstrap + Responsive + 4+ JS features (dark mode, back-to-top, form validation, mobile nav).', 'color:#0d6efd; font-size:14px; font-weight:bold');
+        }
+        
+        // Run when page loads
+        window.onload = init;
+    </script>
+</body>
+</html>

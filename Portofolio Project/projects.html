@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Yussef Abushaara</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root { --primary-color: #0d6efd; }
+        body { scroll-behavior: smooth; }
+        .navbar { transition: all 0.3s ease; }
+        .project-card { transition: all 0.3s ease; }
+        .project-card:hover { transform: translateY(-10px); box-shadow: 0 15px 30px rgba(0,0,0,0.15); }
+        .hero-projects {
+            background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+            color: white;
+            padding: 120px 0 80px;
+        }
+    </style>
+</head>
+<body data-bs-theme="light">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4" href="index.html">
+                <i class="bi bi-code-slash me-2"></i>Yussef Abushaara
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="projects.html">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <div class="form-check form-switch ms-3">
+                    <input class="form-check-input" type="checkbox" id="darkModeToggle" onchange="toggleDarkMode()">
+                    <label class="form-check-label" for="darkModeToggle"><i class="bi bi-moon-stars-fill" id="themeIcon"></i></label>
+                </div>
+                <a href="contact.html" class="btn btn-primary ms-3">Let's Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Projects Hero -->
+    <section class="hero-projects text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">My Projects</h1>
+            <p class="lead fs-3 mt-3">Built with HTML • CSS • JavaScript • Bootstrap</p>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="py-5">
+        <div class="container py-5">
+            <div class="row g-4">
+                <!-- Project 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-primary bg-opacity-10 text-primary p-3 rounded-3 text-center mb-4 fs-1">
+                                <i class="bi bi-person-circle"></i>
+                            </div>
+                            <h5 class="card-title">Personal Portfolio Website</h5>
+                            <p class="card-text text-muted">The website you're viewing right now! Fully responsive, dark/light mode, form validation, mobile menu, and back-to-top button! .</p>
+                            <div class="d-flex flex-wrap gap-2 mt-4">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                                <span class="badge bg-primary">JS</span>
+                                <span class="badge bg-primary">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4">
+                            <a href="index.html" class="btn btn-outline-primary w-100">View Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-success bg-opacity-10 text-success p-3 rounded-3 text-center mb-4 fs-1">
+                                <i class="bi bi-check2-circle"></i>
+                            </div>
+                            <h5 class="card-title">Food Lovers Restaurant</h5>
+                            <p class="card-text text-muted">A website for food lovers restaurant responsive and made by sections and nav and divs and more! .</p>
+                            <div class="d-flex flex-wrap gap-2 mt-4">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4">
+                            <a href="#" class="btn btn-outline-primary w-100">Full Project is in the Folder</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card project-card h-100 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <div class="bg-info bg-opacity-10 text-info p-3 rounded-3 text-center mb-4 fs-1">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                            <h5 class="card-title">Furni Online Shopping Website</h5>
+                            <p class="card-text text-muted">Online Shopping Website for Furni Company for selling Furniture Created By HTML @ CSS @ JS @ Bootstrap! .</p>
+                            <div class="d-flex flex-wrap gap-2 mt-4">
+                                <span class="badge bg-primary">HTML</span>
+                                <span class="badge bg-primary">CSS</span>
+                                <span class="badge bg-primary">JS</span>
+                                <span class="badge bg-primary">Bootstrap</span>
+                            </div>
+                        </div>
+                        <div class="card-footer bg-transparent border-0 p-4">
+                            <a href="#" class="btn btn-outline-primary w-100">Full Project is in the Folder</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="https://github.com/" target="_blank" class="btn btn-outline-primary btn-lg">
+                    See All Projects on GitHub <i class="bi bi-github ms-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2026 Yussef Abushaara • Final Project – WE School IT Web Programming</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="index.html" class="text-white text-decoration-underline me-3">Home</a>
+                    <a href="about.html" class="text-white text-decoration-underline me-3">About</a>
+                    <a href="projects.html" class="text-white text-decoration-underline me-3">Projects</a>
+                    <a href="contact.html" class="text-white text-decoration-underline">Contact</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top + Scripts -->
+    <button onclick="scrollToTop()" id="backToTopBtn" class="btn btn-primary rounded-circle position-fixed bottom-0 end-0 m-4" style="display:none; z-index:1000;">
+        <i class="bi bi-arrow-up fs-4"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleDarkMode() {
+            const html = document.documentElement;
+            const isDark = html.getAttribute('data-bs-theme') === 'dark';
+            const icon = document.getElementById('themeIcon');
+            if (isDark) {
+                html.setAttribute('data-bs-theme', 'light');
+                icon.classList.replace('bi-sun-fill', 'bi-moon-stars-fill');
+                localStorage.setItem('theme', 'light');
+            } else {
+                html.setAttribute('data-bs-theme', 'dark');
+                icon.classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+                localStorage.setItem('theme', 'dark');
+            }
+        }
+        function loadTheme() {
+            if (localStorage.getItem('theme') === 'dark') {
+                document.documentElement.setAttribute('data-bs-theme', 'dark');
+                document.getElementById('themeIcon').classList.replace('bi-moon-stars-fill', 'bi-sun-fill');
+                document.getElementById('darkModeToggle').checked = true;
+            }
+        }
+        function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
+        function handleScroll() {
+            document.getElementById('backToTopBtn').style.display = window.scrollY > 400 ? 'flex' : 'none';
+        }
+        window.onload = () => { loadTheme(); window.addEventListener('scroll', handleScroll); };
+    </script>
+</body>
+</html>
